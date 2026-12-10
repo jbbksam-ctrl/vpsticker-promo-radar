@@ -3,7 +3,7 @@
 Published monthly and annual prices for virtual private server (VPS) plans, read directly
 from the public pricing pages of 15 hosting providers.
 
-Snapshot date: **2026-12-09** (UTC `2026-12-09T20:17:14Z`)
+Snapshot date: **2026-12-10** (UTC `2026-12-10T13:49:27Z`)
 Offers: **30** across **15** providers
 
 ## Files
