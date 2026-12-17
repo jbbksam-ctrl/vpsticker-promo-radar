@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:40:04Z",
+  "generated_at": "2026-12-17T21:53:55Z",
   "brand": "vpsticker",
   "domain": "vpsticker.com",
   "locale": "en-US",
@@ -172,7 +172,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 0.5,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "OVHcloud",
@@ -186,7 +186,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 1.4,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "BuyVM",
@@ -200,7 +200,7 @@
       "currency": "USD",
       "period": "year",
       "price_monthly": 2.0,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "IONOS",
@@ -214,7 +214,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 2.0,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Cloudzy",
@@ -228,7 +228,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 2.48,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Cloudzy",
@@ -242,7 +242,7 @@
       "currency": "USD",
       "period": "year",
       "price_monthly": 2.5,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "ScalaHosting",
@@ -256,7 +256,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 2.95,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "DreamHost",
@@ -270,7 +270,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 3.99,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "DigitalOcean",
@@ -284,7 +284,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 4.0,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "SSD Nodes",
@@ -298,7 +298,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 5.5,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "GreenGeeks",
@@ -313,7 +313,7 @@
       "period": "month",
       "price_monthly": 6.49,
       "valid_until": "2026-12-31",
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Hostinger",
@@ -328,21 +328,7 @@
       "period": "month",
       "price_monthly": 6.49,
       "valid_until": "2027-12-17",
-      "fetched_at": "2026-12-17T12:40:04Z"
-    },
-    {
-      "provider": "InMotion Hosting",
-      "provider_slug": "inmotion-hosting",
-      "provider_link": "https://www.inmotionhosting.com",
-      "title": "VPS 2 vCPU",
-      "offer_url": "https://www.inmotionhosting.com/vps-hosting",
-      "source_url": "https://www.inmotionhosting.com/vps-hosting",
-      "extraction": "jsonld:offer",
-      "price": 6.99,
-      "currency": "USD",
-      "period": "month",
-      "price_monthly": 6.99,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Hostwinds",
@@ -356,7 +342,21 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 7.14,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
+    },
+    {
+      "provider": "InMotion Hosting",
+      "provider_slug": "inmotion-hosting",
+      "provider_link": "https://www.inmotionhosting.com",
+      "title": "VPS 2 vCPU",
+      "offer_url": "https://www.inmotionhosting.com/vps-hosting",
+      "source_url": "https://www.inmotionhosting.com/vps-hosting",
+      "extraction": "jsonld:offer",
+      "price": 7.99,
+      "currency": "USD",
+      "period": "month",
+      "price_monthly": 7.99,
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "GreenGeeks",
@@ -371,7 +371,7 @@
       "period": "month",
       "price_monthly": 8.79,
       "valid_until": "2026-12-31",
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Hostinger",
@@ -386,7 +386,7 @@
       "period": "month",
       "price_monthly": 8.99,
       "valid_until": "2027-12-17",
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "InMotion Hosting",
@@ -396,11 +396,11 @@
       "offer_url": "https://www.inmotionhosting.com/vps-hosting",
       "source_url": "https://www.inmotionhosting.com/vps-hosting",
       "extraction": "jsonld:offer",
-      "price": 8.99,
+      "price": 9.99,
       "currency": "USD",
       "period": "month",
-      "price_monthly": 8.99,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "price_monthly": 9.99,
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Verpex",
@@ -414,7 +414,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 10.0,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "GreenGeeks",
@@ -429,7 +429,7 @@
       "period": "month",
       "price_monthly": 12.99,
       "valid_until": "2026-12-31",
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Hostinger",
@@ -444,7 +444,7 @@
       "period": "month",
       "price_monthly": 12.99,
       "valid_until": "2027-12-17",
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "TransIP",
@@ -458,7 +458,7 @@
       "currency": "EUR",
       "period": "month",
       "price_monthly": 12.99,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "InMotion Hosting",
@@ -468,11 +468,11 @@
       "offer_url": "https://www.inmotionhosting.com/vps-hosting",
       "source_url": "https://www.inmotionhosting.com/vps-hosting",
       "extraction": "jsonld:offer",
-      "price": 13.99,
+      "price": 19.99,
       "currency": "USD",
       "period": "month",
-      "price_monthly": 13.99,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "price_monthly": 19.99,
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Verpex",
@@ -486,7 +486,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 20.0,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "GreenGeeks",
@@ -501,7 +501,7 @@
       "period": "month",
       "price_monthly": 25.99,
       "valid_until": "2026-12-31",
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Hostinger",
@@ -516,7 +516,7 @@
       "period": "month",
       "price_monthly": 25.99,
       "valid_until": "2027-12-17",
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "InMotion Hosting",
@@ -526,11 +526,11 @@
       "offer_url": "https://www.inmotionhosting.com/vps-hosting",
       "source_url": "https://www.inmotionhosting.com/vps-hosting",
       "extraction": "jsonld:offer",
-      "price": 27.99,
+      "price": 31.99,
       "currency": "USD",
       "period": "month",
-      "price_monthly": 27.99,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "price_monthly": 31.99,
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "InMotion Hosting",
@@ -540,11 +540,11 @@
       "offer_url": "https://www.inmotionhosting.com/vps-hosting",
       "source_url": "https://www.inmotionhosting.com/vps-hosting",
       "extraction": "jsonld:offer",
-      "price": 34.99,
+      "price": 39.99,
       "currency": "USD",
       "period": "month",
-      "price_monthly": 34.99,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "price_monthly": 39.99,
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Verpex",
@@ -558,7 +558,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 40.0,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "Verpex",
@@ -572,7 +572,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 55.0,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "UltaHost",
@@ -586,7 +586,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 132.49,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "UltaHost",
@@ -600,7 +600,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 234.69,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "UltaHost",
@@ -614,7 +614,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 380.89,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     },
     {
       "provider": "UltaHost",
@@ -628,7 +628,7 @@
       "currency": "USD",
       "period": "month",
       "price_monthly": 496.59,
-      "fetched_at": "2026-12-17T12:40:04Z"
+      "fetched_at": "2026-12-17T21:53:55Z"
     }
   ]
 }
